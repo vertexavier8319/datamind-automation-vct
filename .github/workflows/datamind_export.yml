@@ -46,7 +46,7 @@ jobs:
       - name: Instalar librerías requeridas
         run: |
           python -m pip install --upgrade pip
-          pip install requests
+          pip install -r requirements.txt
 
       - name: Ejecutar Script Extractor Datamind B2B
         env:
